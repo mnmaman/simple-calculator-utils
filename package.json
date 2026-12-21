@@ -1,6 +1,6 @@
 {
   "name": "simple-calculator-utils",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A simple calculator npm package",
   "main": "src/index.js",
   "keywords": [
@@ -15,12 +15,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mnmaman/simple-calculator.git"
+    "url": "git+https://github.com/mnmaman/simple-calculator-utils.git"
   },
   "keywords": [],
   "type": "commonjs",
   "bugs": {
-    "url": "https://github.com/mnmaman/simple-calculator/issues"
+    "url": "https://github.com/mnmaman/simple-calculator-utils/issues"
   },
-  "homepage": "https://github.com/mnmaman/simple-calculator#readme"
+  "homepage": "https://github.com/mnmaman/simple-calculator-utils#readme"
 }
