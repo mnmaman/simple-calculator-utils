@@ -1,0 +1,26 @@
+{
+  "name": "simple-calculator",
+  "version": "1.0.0",
+  "description": "A simple calculator npm package",
+  "main": "src/index.js",
+  "keywords": [
+    "calculator",
+    "math",
+    "utility"
+  ],
+  "author": "Mohamed Aman",
+  "license": "MIT",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mnmaman/simple-calculator.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mnmaman/simple-calculator/issues"
+  },
+  "homepage": "https://github.com/mnmaman/simple-calculator#readme"
+}
