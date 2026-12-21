@@ -1,5 +1,5 @@
 {
-  "name": "simple-calculator",
+  "name": "simple-calculator-utils",
   "version": "1.0.0",
   "description": "A simple calculator npm package",
   "main": "src/index.js",
